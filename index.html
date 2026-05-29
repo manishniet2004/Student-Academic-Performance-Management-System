@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Performance Management System</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="header-content">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTr-HDkwJF-NvwJlfAcSQuj9UtoeMnBF2Tlcg&s" alt="NIET Logo" class="niet-logo">
+            <h1>Student Academic Performance Management System</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Input Form -->
+        <div class="input-container">
+            <input type="text" placeholder="Name" id="name">
+            <input type="email" placeholder="Email" id="email">
+            <input type="text" placeholder="Course" id="course">
+            <input type="text" placeholder="Branch" id="branch">
+            <input type="number" placeholder="Roll No." id="rollno">
+            <input type="number" step="0.01" placeholder="CGPA" id="cgpa">
+        </div>
+        <button class="button" type="submit" id="submit" onclick="addStudent()">Add Student</button>
+
+        <!-- Search Bar -->
+        <input class="search" type="text" id="search" onkeyup="search()" placeholder="Search by Name, Email, Course, or Branch">
+
+        <!-- Table Section -->
+        <table class="table" id="table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Student Name</th>
+                    <th>Email</th>
+                    <th>Course</th>
+                    <th>Branch</th>
+                    <th>Roll No.</th>
+                    <th>CGPA</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+        </table>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

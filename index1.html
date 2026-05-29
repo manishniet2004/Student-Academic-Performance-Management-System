@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Sectioning Based on CGPA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Student CGPA Based Sectioning</h1>
+    </header>
+
+    <div class="container">
+        <div class="input-container">
+            <input type="text" id="name" placeholder="Student Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="number" id="cgpa" placeholder="CGPA" step="0.01">
+            <input type="text" id="course" placeholder="Course">
+            <input type="text" id="branch" placeholder="Branch">
+            <input type="number" id="rollno" placeholder="Roll No.">
+        </div>
+        <button id="submit" onclick="processStudent()">Submit</button>
+
+        <table id="student-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>CGPA</th>
+                    <th>Course</th>
+                    <th>Branch</th>
+                    <th>Roll No.</th>
+                    <th>Section</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="student-table-body"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
